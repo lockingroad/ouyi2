@@ -2,6 +2,19 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+### Prerequisites
+
+This project requires **Node.js version >= 18.17.0**.
+
+If your current Node.js version is unsupported (e.g., v18.13.0), we recommend using [nvm](https://github.com/nvm-sh/nvm) to switch to a compatible version:
+
+```bash
+nvm install v20.20.0
+nvm use v20.20.0
+```
+
+### Running the Development Server
+
 First, run the development server:
 
 ```bash
